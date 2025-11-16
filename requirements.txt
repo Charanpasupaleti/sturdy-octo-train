@@ -1,0 +1,8 @@
+# AI Automation System - Requirements
+# No external dependencies required for basic functionality
+# All core features use Python standard library
+
+# Optional: For enhanced features (uncomment if needed)
+# requests>=2.31.0  # For web API integrations
+# schedule>=1.2.0   # For advanced scheduling
+# nltk>=3.8.1       # For advanced NLP features
